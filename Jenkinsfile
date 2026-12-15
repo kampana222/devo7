@@ -1,4 +1,3 @@
-// Jenkinsfile
 pipeline {
     agent any
 
@@ -20,12 +19,6 @@ pipeline {
             steps {
                 echo 'Executing automated tests'
                 bat 'python -m unittest app'
-            }
-        }
-
-        stage('Run Application') {
-            steps {
-                bat 'python app.py'
             }
         }
     }
