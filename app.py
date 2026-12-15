@@ -1,4 +1,3 @@
-# app.py
 import unittest
 
 # Application code
@@ -24,7 +23,7 @@ class TestCalculator(unittest.TestCase):
 
 # Main application
 if __name__ == "__main__":
-    print("Student Calculator Applicationnnnn")
+    print("Student Calculator Application")
     print("Addition:", add(10, 20))
     print("Subtraction:", subtract(20, 10))
     print("Multiplication:", multiply(5, 4))
