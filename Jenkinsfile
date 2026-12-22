@@ -18,7 +18,7 @@ pipeline {
         stage('Test') {
             steps {
                 echo 'Executing automated tests'
-                bat 'python -m unittest app'
+                bat '"C:\\Users\\kampa\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m unittest app'
             }
         }
     }
