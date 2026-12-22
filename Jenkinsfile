@@ -11,7 +11,7 @@ pipeline {
         stage('Build') {
             steps {
                 echo 'Checking python application'
-                bat 'python -m py_compile app.py'
+                bat'"C:\\Users\\kampa\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" -m py_compile app.py'
             }
         }
 
